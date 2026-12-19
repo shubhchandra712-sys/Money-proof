@@ -1,0 +1,10 @@
+{
+  "description": "Track business and personal finances separately with transaction records, receivables, proof attachments, analytics, and partner read-only access in INR.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
